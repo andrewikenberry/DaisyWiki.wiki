@@ -56,7 +56,7 @@ There you will find the complete usage, a code snippet, and in the case of Seed 
 
 ### Firmware Development
 
-- Follow [this Wiki page](https://github.com/electro-smith/DaisyWiki/wiki/1.-Setting-Up-Your-Development-Environment) to set up your development environment
+- Follow [this Wiki page](https://github.com/electro-smith/DaisyWiki/wiki/1.-Setting-Up-Your-Development-Environment) to set up your development environment. If you plan on using Arduino, check out the [Getting Started Arduino edition](https://github.com/electro-smith/DaisyWiki/wiki/1a.-Getting-Started-(Arduino-Edition)). 
 
 - [DaisySP](https://github.com/electro-smith/DaisySP) is a DSP library specifically tailored for the Daisy environment. Browse the [reference documentation](https://electro-smith.github.io/DaisySP/index.html) and check out the [examples folder](https://github.com/electro-smith/DaisySP/tree/master/examples)
 
