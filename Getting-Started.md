@@ -1,6 +1,6 @@
-### Welcome to the Daisy ecosystem! 
+## Welcome to the Daisy Ecosystem! 
 
-Let's walk you through the process of getting started with Daisy and your potential next steps after completing this tutorial. 
+This Wiki page will walk you through the process of getting started with the Daisy and your next steps after completing this tutorial. 
 
 [1. Upload an Example Program]()
 
@@ -8,7 +8,7 @@ Let's walk you through the process of getting started with Daisy and your potent
 
 [3. Next Steps]()
 
-### 1. Upload an Example Program
+## 1. Upload an Example Program
 First we're going to upload an example program to your Daisy hardware using our [Web Programmer](https://electro-smith.github.io/Programmer/) tool. 
 
 In order to use this tool you will need the following:
@@ -16,25 +16,23 @@ In order to use this tool you will need the following:
 - [Daisy Seed](https://www.electro-smith.com/daisy/daisy) development board
 - Micro USB Cable
 
-That's it!
-
 **Here are the steps for uploading a program to the Daisy:**
 
-- In a Chrome browser window, navigate to the [Electrosmith Web Programmer](https://electro-smith.github.io/Programmer/).
+- In a Chrome browser window, navigate to the [Electrosmith Web Programmer](https://electro-smith.github.io/Programmer/)
 
-- Once there, connect the Daisy Seed to your computer using a micro USB cable.  
+- Once there, connect the Daisy Seed to your computer using a micro USB cable
 
-- Put your Daisy into flashable mode by holding down the BOOT button, and pressing the RESET button. Once you release the RESET button you can let go of the BOOT button (You'll know you performed the button combo correctly if the USER LED on your Daisy stops flashing). 
+- Put your Daisy into flashable mode by holding down the BOOT button, and pressing the RESET button. Once you release the RESET button you can let go of the BOOT button (You'll know you performed the button combo correctly if the USER LED on your Daisy stops flashing)
 
-- Connect Daisy as a DFU device by clicking the "Connect" button at the top of the Web Programmer page. 
+- Connect Daisy as a DFU device by clicking the "Connect" button at the top of the Web Programmer page
 
-- In the dialog box that opens select, "DFU in FS Mode" and then "Connect".
+- In the dialog box that opens, select "DFU in FS Mode" and then click "Connect"
 
-- Use the "Platform" dropdown to choose the Daisy hardware that you will be using. For the bare Daisy development board, select "seed". 
+- Use the "Platform" dropdown to choose the Daisy hardware that you will be using. For the bare Daisy development board, select "seed"
 
-- You can now browse the available examples for your chosen device using the "Example" dropdown. 
+- You can now browse the available examples for your chosen device using the "Example" dropdown
 
-- Once an example program is selected, click "Program" on the right hand side of the screen to upload the program to your Daisy. 
+- Once an example program is selected, click "Program" on the right hand side of the screen to upload the program to your Daisy
 
 Upon a successful flash you should see the following output:
 ```` 
@@ -47,7 +45,47 @@ Done!
 
 The uploaded program will now be running on your Daisy!
 
-### Make Some Sound
+## 2. Make Some Sound
+The function of your example program will vary based on your chosen hardware platform but the description in the web programmer will document its basic usage.
+ 
+To dive further with the example program, navigate to the example's folder in the [DaisyExamples GitHub repo.](https://github.com/electro-smith/DaisyExamples)
 
+There you will find the complete usage, a code snippet, and in the case of Seed examples, a breadboard diagram and schematic for the accompanying circuit. 
 
+## 3. Next Steps
 
+### Firmware Development
+
+- Follow [this Wiki page](https://github.com/electro-smith/DaisyWiki/wiki/1.-Setting-Up-Your-Development-Environment) to set up your development environment
+
+- [DaisySP](https://github.com/electro-smith/DaisySP) is a DSP library specifically tailored for the Daisy environment. Browse the [reference documentation](https://electro-smith.github.io/DaisySP/index.html) and check out the [examples folder](https://github.com/electro-smith/DaisySP/tree/master/examples)
+
+- [libDaisy ](https://github.com/electro-smith/libDaisy) is a hardware abstraction library which provides easy access to things such as ADC reads, GPIO, MIDI drivers, and more. Browse the [reference documentation here](https://github.com/electro-smith/libDaisy/blob/master/doc/libdaisy_reference.pdf)
+
+- [DaisyExamples](https://github.com/electro-smith/DaisyExamples) is home to all of our example programs and circuits for the Daisy platform and associated hardware
+
+- [ArduinoAudio](https://github.com/electro-smith/ArduinoAudio) is an Arduino library for the Daisy platform and provides access to the audio callback, codec configuration, and more
+
+- [ArduinoDaisySP](https://github.com/electro-smith/ArduinoDaisySP) is a wrapper for our DaisySP DSP library
+
+- [Web Programmer](https://electro-smith.github.io/Programmer/) is an online tool capable of flashing precompiled binaries to your Daisy device using a graphical interface. You can browse our available programs, or upload your own
+
+### Circuit Design
+
+- The [Daisy Seed pinout diagram](https://github.com/electro-smith/DaisyWiki/wiki/2.-Daisy-Seed-Pinout) is located on our Wiki
+
+- To start adding your own circuits to the Daisy, you can browse our [Seed example programs](https://github.com/electro-smith/DaisyExamples/tree/master/seed) which are each accompanied by a schematic, breadboard diagram, and Fritzing file. This is a great way to get started with basic circuit design such as audio IO, ADC inputs, using potentiometers, etc.
+
+- Check out our [Hardware GitHub repo](https://github.com/electro-smith/Hardware) for the Daisy Seed schematic, as well as reference designs for Eurorack modules, Guitar pedals, and our evaluation platforms. For each evaluation platform (Pod, Patch, Petal, Field) you will find a schematic PDF and EAGLE file located within the GitHub repo.
+
+- If you plan on designing your own PCB for the Daisy, you can find an EAGLE part in our [Electrosmith EAGLE Library](https://www.electro-smith.com/eagle-library)
+
+### Community and Support
+
+Here are some ways to get support and connect with other users and developers:
+
+- Join the [Daisy Forum](https://forum.electro-smith.com/)
+
+- Make a [GitHub Issue](https://github.com/electro-smith) on the repo that best matches your topic
+
+- Join the [Daisy Slack Workspace](https://es-daisy.slack.com/#/) - shoot us an email at hello(at)electro-smith(dot)com to receive an invitation
