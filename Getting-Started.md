@@ -22,3 +22,6 @@ Once there, connect your Daisy Seed to your computer using a micro USB cable.
 
 Put your Daisy into flashable mode by holding down the BOOT button, and pressing the RESET button. Once you release the RESET button you can let go of the BOOT button.  
 
+You'll know you performed the button combo correctly if the USER LED on your Daisy stops flashing (All Daisy Seeds are flashed with a 'Blink' example during the QC process). 
+
+
