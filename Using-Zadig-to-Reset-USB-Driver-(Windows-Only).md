@@ -6,11 +6,11 @@ You can use the free program Zadig to accomplish this process.
 
 - Launch Zadig and put the Daisy into bootloader mode by holding the BOOT button down, and then pressing the RESET button.
 
-- Click the Options menu in Zadig and select "List All Devices." Reference screenshot below:
+- Click the Options menu in Zadig and select "List All Devices."
 
 ![](https://github.com/electro-smith/DaisyWiki/blob/master/resources/Zadig_Screenshot_1.png)
 
-In the drop down menu inside the main window, select "DFU in FS mode," followed by selecting WinUSB in the target driver box. Reference screenshot below:
+In the drop down menu inside the main window, select "DFU in FS mode," followed by selecting WinUSB in the target driver box. 
 
 ![](https://github.com/electro-smith/DaisyWiki/blob/master/resources/Zadig_Screenshot_2.png)
 
